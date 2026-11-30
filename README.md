@@ -4,36 +4,40 @@
   <p><b>About me</b></p>
   <p>🎓 Studying Systems Analysis and Development at IFPR - 2/6</p>
 
-  <p><b>Technologies</b></p>
-  <img src="https://skillicons.dev/icons?i=github,vscode,ubuntu,mysql,postgres" alt="Technologies">
+ <div align="center">
+  <h3>
+    <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px" />
+    <i>Tecnologias em aprendizado</i>
+  </h3>
+
+  <table>
+    <tr>
+      <td align="center">
+        <kbd><b>Back-end</b></kbd><br><br>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40" alt="C" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" height="40" alt="Java" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40" alt="PHP" />
+      </td>
+      <td align="center">
+        <kbd><b>Front-end</b></kbd><br><br>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" />
+      </td>
+      <td align="center">
+        <kbd><b>Banco de Dados & Outros</b></kbd><br><br>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" height="40" alt="Linux" />
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
+  <a href="https://github.com/VitorFelde">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=VitorFelde&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VitorFelde&layout=compact&langs_count=8&theme=synthwave"/>
+  </a>
 </div>
-
----
-
-<h2 align="center">⌨️ Coding Activity</h2>
-
-<p align="center">
-  My coding time and language stats, tracked with WakaTime and updated automatically.
-</p>
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 31 May 2026 - To: 29 November 2026
-
-Total Time: 23 hrs 32 mins
-
-PHP             13 hrs 8 mins         █████████████▓░░░░░░░░░░░   54.80 %
-Java            5 hrs 48 mins         ██████░░░░░░░░░░░░░░░░░░░   24.26 %
-SQL             2 hrs 52 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.03 %
-C               53 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 %
-Other           25 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.79 %
-Markdown        20 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.39 %
-JSON            13 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.97 %
-HTML            4 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
-Text            3 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
-CSV             3 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 %
-```
-
-<!--END_SECTION:waka-->
-
