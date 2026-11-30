@@ -23,18 +23,24 @@
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript" />
       </td>
       <td align="center">
+        <kbd><b>Frameworks</b></kbd><br><br>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" height="40" alt="Bootstrap" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="40" height="40" alt="Vue.js" />
+        <img src="https://cdn.simpleicons.org/slim/719E40" width="40" height="40" alt="Slim Framework" />
+      </td>
+      <td align="center">
         <kbd><b>Database & Tools</b></kbd><br><br>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL" />
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL" />
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/ubuntu-original.svg" width="40" height="40" alt="Linux" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" width="40" height="40" alt="Ubuntu" />
       </td>
     </tr>
   </table>
 
   <br>
 
-<h3>📊 <i>GitHub Stats</i></h3>
+  <h3>📊 <i>GitHub Stats</i></h3>
 
   <a href="https://github.com/VitorFelde">
     <img height="175em" src="https://github-readme-stats.vercel.app/api?username=VitorFelde&theme=tokyonight&show_icons=true&hide_border=false"/>&nbsp;
