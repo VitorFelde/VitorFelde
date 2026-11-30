@@ -26,7 +26,7 @@
         <kbd><b>Frameworks</b></kbd><br><br>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="40" height="40" alt="Bootstrap" />
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" width="40" height="40" alt="Vue.js" />
-        <img src="https://cdn.simpleicons.org/slim/719E40" width="40" height="40" alt="Slim Framework" />
+        <img src="https://raw.githubusercontent.com/slimphp/Slim-Website/gh-pages/assets/images/favicon.png" width="40" height="40" alt="Slim Framework" />
       </td>
       <td align="center">
         <kbd><b>Database & Tools</b></kbd><br><br>
