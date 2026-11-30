@@ -1,10 +1,4 @@
- <div align="center">
-  <h3>
-    <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px" />
-    <i>Tecnologias em aprendizado</i>
-  </h3>
-
- <div align="center">
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=180&section=header&text=Hello,%20I'm%20Vitor&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Systems%20Analysis%20and%20Development%20Student%20@%20IFPR%20(2/6)&descAlignY=58&descSize=16" width="100%"/>
 </div>
 
