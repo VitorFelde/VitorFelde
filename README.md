@@ -37,7 +37,7 @@
   <br>
 
   <a href="https://github.com/VitorFelde">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=VitorFelde&show_icons=true&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=VitorFelde&theme=dracula&show_icons=true&include_all_commits=true&count_private=true"/>
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VitorFelde&layout=compact&langs_count=8&theme=synthwave"/>
   </a>
 </div>
