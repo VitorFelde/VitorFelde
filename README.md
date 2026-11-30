@@ -1,9 +1,3 @@
-<h1 align="center">Hello, I'm Vitor</h1>
-
-<div align="center">
-  <p><b>About me</b></p>
-  <p>🎓 Studying Systems Analysis and Development at IFPR - 2/6</p>
-
  <div align="center">
   <h3>
     <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px" />
