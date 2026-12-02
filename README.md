@@ -44,7 +44,7 @@
 
   <a href="https://github.com/VitorFelde">
     <img height="175em" src="https://github-readme-stats.vercel.app/api?username=VitorFelde&theme=tokyonight&show_icons=true&hide_border=false"/>&nbsp;
-    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VitorFelde&layout=compact&langs_count=8&theme=tokyonight&hide_border=false"/>
+    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VitorFelde&layout=compact&langs_count=8&theme=tokyonight&hide_border=false"/>;
   </a>
 
   <br>
